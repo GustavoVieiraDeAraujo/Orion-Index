@@ -24,7 +24,7 @@
     <text x="20" y="65" class="lbl">Orion-Index</text>
     <rect x="20" y="73" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="73" width="286" height="11" rx="5.5" fill="#f59e0b" class="bar"/>
-    <text x="314" y="82" class="val">401</text>
+    <text x="314" y="82" class="val">403</text>
     <text x="20" y="115" class="lbl">Processo-Seletivo-Crescer-CWI</text>
     <rect x="20" y="123" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="123" width="163" height="11" rx="5.5" fill="#f59e0b" class="bar"/>
