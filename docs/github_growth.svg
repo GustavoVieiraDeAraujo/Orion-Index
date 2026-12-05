@@ -24,7 +24,7 @@
     <text x="20" y="65" class="lbl">Rust</text>
     <rect x="20" y="73" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="73" width="286" height="11" rx="5.5" fill="#dea584" class="bar"/>
-    <text x="314" y="82" class="val">6.6%</text>
+    <text x="314" y="82" class="val">6.7%</text>
     <text x="20" y="115" class="lbl">TypeScript</text>
     <rect x="20" y="123" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="123" width="195" height="11" rx="5.5" fill="#3178c6" class="bar"/>
@@ -35,10 +35,10 @@
     <text x="314" y="182" class="val">4.5%</text>
     <text x="20" y="215" class="lbl">Python</text>
     <rect x="20" y="223" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="223" width="189" height="11" rx="5.5" fill="#3572A5" class="bar"/>
+    <rect x="20" y="223" width="188" height="11" rx="5.5" fill="#3572A5" class="bar"/>
     <text x="314" y="232" class="val">4.4%</text>
     <text x="20" y="265" class="lbl">Dart</text>
     <rect x="20" y="273" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="273" width="120" height="11" rx="5.5" fill="#8a8a8a" class="bar"/>
-    <text x="314" y="282" class="val">2.8%</text>
+    <rect x="20" y="273" width="118" height="11" rx="5.5" fill="#8a8a8a" class="bar"/>
+    <text x="314" y="282" class="val">2.7%</text>
 </svg>
