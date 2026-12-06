@@ -91,34 +91,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0541;0.0601;1" values="1;1;0;0" />
     </rect>
-    <rect x="316.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0568;0.0628;1" values="1;1;0;0" />
-    </rect>
-    <rect x="330.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="316.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0595;0.0715;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.0568;0.0688;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0595;0.0715;0.1095;1" values="1;1;1;0;0" />
+        keyTimes="0;0.0568;0.0688;0.1068;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="335.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="321.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0595;0.0715;0.2195;1" values="0;0;1;0;0" />
+        keyTimes="0;0.0568;0.0688;0.2168;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0595;0.2195;1" values="0,0;0,0;4.5,7.8;4.5,7.8"/>
+        keyTimes="0;0.0568;0.2168;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
     </circle>
-    <circle cx="335.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="321.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0595;0.0715;0.2195;1" values="0;0;1;0;0" />
+        keyTimes="0;0.0568;0.0688;0.2168;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0595;0.2195;1" values="0,0;0,0;-8.5,-3.1;-8.5,-3.1"/>
+        keyTimes="0;0.0568;0.2168;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
     </circle>
-    <circle cx="335.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="321.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0595;0.0715;0.2195;1" values="0;0;1;0;0" />
+        keyTimes="0;0.0568;0.0688;0.2168;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0595;0.2195;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
+        keyTimes="0;0.0568;0.2168;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
     </circle>
+    <rect x="330.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0595;0.0655;1" values="1;1;0;0" />
+    </rect>
     <rect x="344.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0622;0.0682;1" values="1;1;0;0" />
@@ -127,10 +127,30 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0649;0.0709;1" values="1;1;0;0" />
     </rect>
-    <rect x="372.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
+    <rect x="372.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+      <animate attributeName="fill" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0676;0.0796;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0676;0.0736;1" values="1;1;0;0" />
+        keyTimes="0;0.0676;0.0796;0.1176;1" values="1;1;1;0;0" />
     </rect>
+    <circle cx="377.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0676;0.0796;0.2276;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0676;0.2276;1" values="0,0;0,0;4.5,7.8;4.5,7.8"/>
+    </circle>
+    <circle cx="377.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0676;0.0796;0.2276;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0676;0.2276;1" values="0,0;0,0;-8.5,-3.1;-8.5,-3.1"/>
+    </circle>
+    <circle cx="377.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0676;0.0796;0.2276;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0676;0.2276;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
+    </circle>
     <rect x="386.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0703;0.0823;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
@@ -155,34 +175,34 @@
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0703;0.2303;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
     </circle>
-    <rect x="400.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="400.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0730;0.0790;1" values="1;1;0;0" />
+    </rect>
+    <rect x="414.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0730;0.0850;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.0757;0.0877;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0730;0.0850;0.1230;1" values="1;1;1;0;0" />
+        keyTimes="0;0.0757;0.0877;0.1257;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="405.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="419.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0730;0.0850;0.2330;1" values="0;0;1;0;0" />
+        keyTimes="0;0.0757;0.0877;0.2357;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0730;0.2330;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+        keyTimes="0;0.0757;0.2357;1" values="0,0;0,0;4.5,7.8;4.5,7.8"/>
     </circle>
-    <circle cx="405.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="419.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0730;0.0850;0.2330;1" values="0;0;1;0;0" />
+        keyTimes="0;0.0757;0.0877;0.2357;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0730;0.2330;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+        keyTimes="0;0.0757;0.2357;1" values="0,0;0,0;-8.5,-3.1;-8.5,-3.1"/>
     </circle>
-    <circle cx="405.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="419.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0730;0.0850;0.2330;1" values="0;0;1;0;0" />
+        keyTimes="0;0.0757;0.0877;0.2357;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0730;0.2330;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+        keyTimes="0;0.0757;0.2357;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
     </circle>
-    <rect x="414.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0757;0.0817;1" values="1;1;0;0" />
-    </rect>
     <rect x="428.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0784;0.0904;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
@@ -207,30 +227,10 @@
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0784;0.2384;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
     </circle>
-    <rect x="442.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
-      <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0811;0.0931;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+    <rect x="442.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0811;0.0931;0.1311;1" values="1;1;1;0;0" />
+        keyTimes="0;0.0811;0.0871;1" values="1;1;0;0" />
     </rect>
-    <circle cx="447.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0811;0.0931;0.2411;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0811;0.2411;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
-    </circle>
-    <circle cx="447.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0811;0.0931;0.2411;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0811;0.2411;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
-    </circle>
-    <circle cx="447.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0811;0.0931;0.2411;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0811;0.2411;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
-    </circle>
     <rect x="456.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0838;0.0898;1" values="1;1;0;0" />
@@ -239,13 +239,33 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0865;0.0925;1" values="1;1;0;0" />
     </rect>
-    <rect x="484.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0892;0.0952;1" values="1;1;0;0" />
-    </rect>
-    <rect x="498.0" y="48.0" width="11" height="11" rx="2.5" fill="#22d3ee">
+    <rect x="484.0" y="48.0" width="11" height="11" rx="2.5" fill="#22d3ee">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0919;0.1039;1" values="#22d3ee;#22d3ee;#f8fafc;#22d3ee" />
+        keyTimes="0;0.0892;0.1012;1" values="#22d3ee;#22d3ee;#f8fafc;#22d3ee" />
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0892;0.1012;0.1392;1" values="1;1;1;0;0" />
+    </rect>
+    <circle cx="489.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0892;0.1012;0.2492;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0892;0.2492;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+    </circle>
+    <circle cx="489.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0892;0.1012;0.2492;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0892;0.2492;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+    </circle>
+    <circle cx="489.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0892;0.1012;0.2492;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0892;0.2492;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+    </circle>
+    <rect x="498.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+      <animate attributeName="fill" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.0919;0.1039;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0919;0.1039;0.1419;1" values="1;1;1;0;0" />
     </rect>
@@ -267,9 +287,9 @@
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0919;0.2519;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
     </circle>
-    <rect x="512.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="512.0" y="48.0" width="11" height="11" rx="2.5" fill="#60a5fa">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0946;0.1066;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.0946;0.1066;1" values="#60a5fa;#60a5fa;#f8fafc;#60a5fa" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0946;0.1066;0.1446;1" values="1;1;1;0;0" />
     </rect>
@@ -291,62 +311,42 @@
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.0946;0.2546;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
     </circle>
-    <rect x="526.0" y="48.0" width="11" height="11" rx="2.5" fill="#60a5fa">
-      <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0973;0.1093;1" values="#60a5fa;#60a5fa;#f8fafc;#60a5fa" />
+    <rect x="526.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0973;0.1093;0.1473;1" values="1;1;1;0;0" />
+        keyTimes="0;0.0973;0.1033;1" values="1;1;0;0" />
     </rect>
-    <circle cx="531.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0973;0.1093;0.2573;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0973;0.2573;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
-    </circle>
-    <circle cx="531.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0973;0.1093;0.2573;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0973;0.2573;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
-    </circle>
-    <circle cx="531.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0973;0.1093;0.2573;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.0973;0.2573;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
-    </circle>
     <rect x="540.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.1000;0.1060;1" values="1;1;0;0" />
     </rect>
-    <rect x="554.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1027;0.1087;1" values="1;1;0;0" />
-    </rect>
-    <rect x="568.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="554.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1054;0.1174;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.1027;0.1147;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1054;0.1174;0.1554;1" values="1;1;1;0;0" />
+        keyTimes="0;0.1027;0.1147;0.1527;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="573.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="559.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1054;0.1174;0.2654;1" values="0;0;1;0;0" />
+        keyTimes="0;0.1027;0.1147;0.2627;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1054;0.2654;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+        keyTimes="0;0.1027;0.2627;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
     </circle>
-    <circle cx="573.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="559.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1054;0.1174;0.2654;1" values="0;0;1;0;0" />
+        keyTimes="0;0.1027;0.1147;0.2627;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1054;0.2654;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+        keyTimes="0;0.1027;0.2627;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
     </circle>
-    <circle cx="573.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="559.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1054;0.1174;0.2654;1" values="0;0;1;0;0" />
+        keyTimes="0;0.1027;0.1147;0.2627;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1054;0.2654;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+        keyTimes="0;0.1027;0.2627;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
     </circle>
+    <rect x="568.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.1054;0.1114;1" values="1;1;0;0" />
+    </rect>
     <rect x="582.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.1081;0.1141;1" values="1;1;0;0" />
@@ -359,34 +359,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.1135;0.1195;1" values="1;1;0;0" />
     </rect>
-    <rect x="624.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1162;0.1222;1" values="1;1;0;0" />
-    </rect>
-    <rect x="638.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="624.0" y="48.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1189;0.1309;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.1162;0.1282;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1189;0.1309;0.1689;1" values="1;1;1;0;0" />
+        keyTimes="0;0.1162;0.1282;0.1662;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="643.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="629.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1189;0.1309;0.2789;1" values="0;0;1;0;0" />
+        keyTimes="0;0.1162;0.1282;0.2762;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1189;0.2789;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
+        keyTimes="0;0.1162;0.2762;1" values="0,0;0,0;4.5,7.8;4.5,7.8"/>
     </circle>
-    <circle cx="643.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="629.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1189;0.1309;0.2789;1" values="0;0;1;0;0" />
+        keyTimes="0;0.1162;0.1282;0.2762;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1189;0.2789;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
+        keyTimes="0;0.1162;0.2762;1" values="0,0;0,0;-8.5,-3.1;-8.5,-3.1"/>
     </circle>
-    <circle cx="643.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="629.5" cy="53.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1189;0.1309;0.2789;1" values="0;0;1;0;0" />
+        keyTimes="0;0.1162;0.1282;0.2762;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.1189;0.2789;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
+        keyTimes="0;0.1162;0.2762;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
     </circle>
+    <rect x="638.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.1189;0.1249;1" values="1;1;0;0" />
+    </rect>
     <rect x="652.0" y="48.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.1216;0.1276;1" values="1;1;0;0" />
@@ -511,34 +511,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.2027;0.2087;1" values="1;1;0;0" />
     </rect>
-    <rect x="428.0" y="62.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="428.0" y="62.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.2054;0.2114;1" values="1;1;0;0" />
+    </rect>
+    <rect x="414.0" y="62.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.2054;0.2174;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.2081;0.2201;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.2054;0.2174;0.2554;1" values="1;1;1;0;0" />
+        keyTimes="0;0.2081;0.2201;0.2581;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="433.5" cy="67.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="419.5" cy="67.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.2054;0.2174;0.3654;1" values="0;0;1;0;0" />
+        keyTimes="0;0.2081;0.2201;0.3681;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.2054;0.3654;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+        keyTimes="0;0.2081;0.3681;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
     </circle>
-    <circle cx="433.5" cy="67.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="419.5" cy="67.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.2054;0.2174;0.3654;1" values="0;0;1;0;0" />
+        keyTimes="0;0.2081;0.2201;0.3681;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.2054;0.3654;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+        keyTimes="0;0.2081;0.3681;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
     </circle>
-    <circle cx="433.5" cy="67.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="419.5" cy="67.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.2054;0.2174;0.3654;1" values="0;0;1;0;0" />
+        keyTimes="0;0.2081;0.2201;0.3681;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.2054;0.3654;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+        keyTimes="0;0.2081;0.3681;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
     </circle>
-    <rect x="414.0" y="62.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.2081;0.2141;1" values="1;1;0;0" />
-    </rect>
     <rect x="400.0" y="62.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.2108;0.2168;1" values="1;1;0;0" />
@@ -747,34 +747,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.3486;0.3546;1" values="1;1;0;0" />
     </rect>
-    <rect x="358.0" y="76.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3514;0.3574;1" values="1;1;0;0" />
-    </rect>
-    <rect x="372.0" y="76.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="358.0" y="76.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3541;0.3661;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.3514;0.3634;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3541;0.3661;0.4041;1" values="1;1;1;0;0" />
+        keyTimes="0;0.3514;0.3634;0.4014;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="377.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="363.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3541;0.3661;0.5141;1" values="0;0;1;0;0" />
+        keyTimes="0;0.3514;0.3634;0.5114;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3541;0.5141;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+        keyTimes="0;0.3514;0.5114;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
     </circle>
-    <circle cx="377.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="363.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3541;0.3661;0.5141;1" values="0;0;1;0;0" />
+        keyTimes="0;0.3514;0.3634;0.5114;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3541;0.5141;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+        keyTimes="0;0.3514;0.5114;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
     </circle>
-    <circle cx="377.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="363.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3541;0.3661;0.5141;1" values="0;0;1;0;0" />
+        keyTimes="0;0.3514;0.3634;0.5114;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3541;0.5141;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+        keyTimes="0;0.3514;0.5114;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
     </circle>
+    <rect x="372.0" y="76.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.3541;0.3601;1" values="1;1;0;0" />
+    </rect>
     <rect x="386.0" y="76.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.3568;0.3628;1" values="1;1;0;0" />
@@ -787,34 +787,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.3622;0.3682;1" values="1;1;0;0" />
     </rect>
-    <rect x="428.0" y="76.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3649;0.3709;1" values="1;1;0;0" />
-    </rect>
-    <rect x="442.0" y="76.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="428.0" y="76.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3676;0.3796;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.3649;0.3769;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3676;0.3796;0.4176;1" values="1;1;1;0;0" />
+        keyTimes="0;0.3649;0.3769;0.4149;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="447.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="433.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3676;0.3796;0.5276;1" values="0;0;1;0;0" />
+        keyTimes="0;0.3649;0.3769;0.5249;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3676;0.5276;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
+        keyTimes="0;0.3649;0.5249;1" values="0,0;0,0;4.5,7.8;4.5,7.8"/>
     </circle>
-    <circle cx="447.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="433.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3676;0.3796;0.5276;1" values="0;0;1;0;0" />
+        keyTimes="0;0.3649;0.3769;0.5249;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3676;0.5276;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
+        keyTimes="0;0.3649;0.5249;1" values="0,0;0,0;-8.5,-3.1;-8.5,-3.1"/>
     </circle>
-    <circle cx="447.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="433.5" cy="81.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3676;0.3796;0.5276;1" values="0;0;1;0;0" />
+        keyTimes="0;0.3649;0.3769;0.5249;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.3676;0.5276;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
+        keyTimes="0;0.3649;0.5249;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
     </circle>
+    <rect x="442.0" y="76.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.3676;0.3736;1" values="1;1;0;0" />
+    </rect>
     <rect x="456.0" y="76.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.3703;0.3763;1" values="1;1;0;0" />
@@ -971,34 +971,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.4730;0.4790;1" values="1;1;0;0" />
     </rect>
-    <rect x="512.0" y="90.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="512.0" y="90.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.4757;0.4817;1" values="1;1;0;0" />
+    </rect>
+    <rect x="498.0" y="90.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4757;0.4877;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.4784;0.4904;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4757;0.4877;0.5257;1" values="1;1;1;0;0" />
+        keyTimes="0;0.4784;0.4904;0.5284;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="517.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4757;0.4877;0.6357;1" values="0;0;1;0;0" />
+        keyTimes="0;0.4784;0.4904;0.6384;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4757;0.6357;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
+        keyTimes="0;0.4784;0.6384;1" values="0,0;0,0;4.5,7.8;4.5,7.8"/>
     </circle>
-    <circle cx="517.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4757;0.4877;0.6357;1" values="0;0;1;0;0" />
+        keyTimes="0;0.4784;0.4904;0.6384;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4757;0.6357;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
+        keyTimes="0;0.4784;0.6384;1" values="0,0;0,0;-8.5,-3.1;-8.5,-3.1"/>
     </circle>
-    <circle cx="517.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4757;0.4877;0.6357;1" values="0;0;1;0;0" />
+        keyTimes="0;0.4784;0.4904;0.6384;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4757;0.6357;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
+        keyTimes="0;0.4784;0.6384;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
     </circle>
-    <rect x="498.0" y="90.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4784;0.4844;1" values="1;1;0;0" />
-    </rect>
     <rect x="484.0" y="90.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.4811;0.4871;1" values="1;1;0;0" />
@@ -1011,34 +1011,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.4865;0.4925;1" values="1;1;0;0" />
     </rect>
-    <rect x="442.0" y="90.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="442.0" y="90.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.4892;0.4952;1" values="1;1;0;0" />
+    </rect>
+    <rect x="428.0" y="90.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4892;0.5012;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.4919;0.5039;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4892;0.5012;0.5392;1" values="1;1;1;0;0" />
+        keyTimes="0;0.4919;0.5039;0.5419;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="447.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="433.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4892;0.5012;0.6492;1" values="0;0;1;0;0" />
+        keyTimes="0;0.4919;0.5039;0.6519;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4892;0.6492;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+        keyTimes="0;0.4919;0.6519;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
     </circle>
-    <circle cx="447.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="433.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4892;0.5012;0.6492;1" values="0;0;1;0;0" />
+        keyTimes="0;0.4919;0.5039;0.6519;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4892;0.6492;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+        keyTimes="0;0.4919;0.6519;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
     </circle>
-    <circle cx="447.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="433.5" cy="95.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4892;0.5012;0.6492;1" values="0;0;1;0;0" />
+        keyTimes="0;0.4919;0.5039;0.6519;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4892;0.6492;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+        keyTimes="0;0.4919;0.6519;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
     </circle>
-    <rect x="428.0" y="90.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.4919;0.4979;1" values="1;1;0;0" />
-    </rect>
     <rect x="414.0" y="90.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.4946;0.5006;1" values="1;1;0;0" />
@@ -1291,34 +1291,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.6622;0.6682;1" values="1;1;0;0" />
     </rect>
-    <rect x="498.0" y="104.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.6649;0.6709;1" values="1;1;0;0" />
-    </rect>
-    <rect x="512.0" y="104.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="498.0" y="104.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.6676;0.6796;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.6649;0.6769;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.6676;0.6796;0.7176;1" values="1;1;1;0;0" />
+        keyTimes="0;0.6649;0.6769;0.7149;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="517.5" cy="109.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="109.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.6676;0.6796;0.8276;1" values="0;0;1;0;0" />
+        keyTimes="0;0.6649;0.6769;0.8249;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.6676;0.8276;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+        keyTimes="0;0.6649;0.8249;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
     </circle>
-    <circle cx="517.5" cy="109.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="109.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.6676;0.6796;0.8276;1" values="0;0;1;0;0" />
+        keyTimes="0;0.6649;0.6769;0.8249;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.6676;0.8276;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+        keyTimes="0;0.6649;0.8249;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
     </circle>
-    <circle cx="517.5" cy="109.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="109.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.6676;0.6796;0.8276;1" values="0;0;1;0;0" />
+        keyTimes="0;0.6649;0.6769;0.8249;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.6676;0.8276;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+        keyTimes="0;0.6649;0.8249;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
     </circle>
+    <rect x="512.0" y="104.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.6676;0.6736;1" values="1;1;0;0" />
+    </rect>
     <rect x="526.0" y="104.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.6703;0.6763;1" values="1;1;0;0" />
@@ -1455,34 +1455,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.7595;0.7655;1" values="1;1;0;0" />
     </rect>
-    <rect x="512.0" y="118.0" width="11" height="11" rx="2.5" fill="#60a5fa">
+    <rect x="512.0" y="118.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.7622;0.7682;1" values="1;1;0;0" />
+    </rect>
+    <rect x="498.0" y="118.0" width="11" height="11" rx="2.5" fill="#60a5fa">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.7622;0.7742;1" values="#60a5fa;#60a5fa;#f8fafc;#60a5fa" />
+        keyTimes="0;0.7649;0.7769;1" values="#60a5fa;#60a5fa;#f8fafc;#60a5fa" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.7622;0.7742;0.8122;1" values="1;1;1;0;0" />
+        keyTimes="0;0.7649;0.7769;0.8149;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="517.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.7622;0.7742;0.9222;1" values="0;0;1;0;0" />
+        keyTimes="0;0.7649;0.7769;0.9249;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.7622;0.9222;1" values="0,0;0,0;4.5,7.8;4.5,7.8"/>
+        keyTimes="0;0.7649;0.9249;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
     </circle>
-    <circle cx="517.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.7622;0.7742;0.9222;1" values="0;0;1;0;0" />
+        keyTimes="0;0.7649;0.7769;0.9249;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.7622;0.9222;1" values="0,0;0,0;-8.5,-3.1;-8.5,-3.1"/>
+        keyTimes="0;0.7649;0.9249;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
     </circle>
-    <circle cx="517.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.7622;0.7742;0.9222;1" values="0;0;1;0;0" />
+        keyTimes="0;0.7649;0.7769;0.9249;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.7622;0.9222;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
+        keyTimes="0;0.7649;0.9249;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
     </circle>
-    <rect x="498.0" y="118.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.7649;0.7709;1" values="1;1;0;0" />
-    </rect>
     <rect x="484.0" y="118.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.7676;0.7736;1" values="1;1;0;0" />
@@ -1539,30 +1539,10 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.8027;0.8087;1" values="1;1;0;0" />
     </rect>
-    <rect x="288.0" y="118.0" width="11" height="11" rx="2.5" fill="#3b82f6">
-      <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.8054;0.8174;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+    <rect x="288.0" y="118.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.8054;0.8174;0.8554;1" values="1;1;1;0;0" />
+        keyTimes="0;0.8054;0.8114;1" values="1;1;0;0" />
     </rect>
-    <circle cx="293.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.8054;0.8174;0.9654;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.8054;0.9654;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
-    </circle>
-    <circle cx="293.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.8054;0.8174;0.9654;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.8054;0.9654;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
-    </circle>
-    <circle cx="293.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.8054;0.8174;0.9654;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.8054;0.9654;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
-    </circle>
     <rect x="274.0" y="118.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.8081;0.8201;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
@@ -1611,10 +1591,30 @@
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.8108;0.9708;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
     </circle>
-    <rect x="246.0" y="118.0" width="11" height="11" rx="2.5" fill="#2d3748">
+    <rect x="246.0" y="118.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+      <animate attributeName="fill" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.8135;0.8255;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.8135;0.8195;1" values="1;1;0;0" />
+        keyTimes="0;0.8135;0.8255;0.8635;1" values="1;1;1;0;0" />
     </rect>
+    <circle cx="251.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.8135;0.8255;0.9735;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.8135;0.9735;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+    </circle>
+    <circle cx="251.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.8135;0.8255;0.9735;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.8135;0.9735;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+    </circle>
+    <circle cx="251.5" cy="123.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.8135;0.8255;0.9735;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.8135;0.9735;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+    </circle>
     <rect x="232.0" y="118.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.8162;0.8222;1" values="1;1;0;0" />
@@ -1759,34 +1759,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.9108;0.9168;1" values="1;1;0;0" />
     </rect>
-    <rect x="302.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9135;0.9195;1" values="1;1;0;0" />
-    </rect>
-    <rect x="316.0" y="132.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="302.0" y="132.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9162;0.9282;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.9135;0.9255;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9162;0.9282;0.9662;1" values="1;1;1;0;0" />
+        keyTimes="0;0.9135;0.9255;0.9635;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="321.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="307.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9162;0.9282;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9135;0.9255;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9162;1.0000;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+        keyTimes="0;0.9135;1.0000;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
     </circle>
-    <circle cx="321.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="307.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9162;0.9282;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9135;0.9255;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9162;1.0000;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+        keyTimes="0;0.9135;1.0000;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
     </circle>
-    <circle cx="321.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="307.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9162;0.9282;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9135;0.9255;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9162;1.0000;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+        keyTimes="0;0.9135;1.0000;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
     </circle>
+    <rect x="316.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.9162;0.9222;1" values="1;1;0;0" />
+    </rect>
     <rect x="330.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.9189;0.9249;1" values="1;1;0;0" />
@@ -1811,34 +1811,34 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.9324;0.9384;1" values="1;1;0;0" />
     </rect>
-    <rect x="414.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9351;0.9411;1" values="1;1;0;0" />
-    </rect>
-    <rect x="428.0" y="132.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+    <rect x="414.0" y="132.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9378;0.9498;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+        keyTimes="0;0.9351;0.9471;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9378;0.9498;0.9878;1" values="1;1;1;0;0" />
+        keyTimes="0;0.9351;0.9471;0.9851;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="433.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="419.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9378;0.9498;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9351;0.9471;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9378;1.0000;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
+        keyTimes="0;0.9351;1.0000;1" values="0,0;0,0;4.5,7.8;4.5,7.8"/>
     </circle>
-    <circle cx="433.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="419.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9378;0.9498;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9351;0.9471;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9378;1.0000;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
+        keyTimes="0;0.9351;1.0000;1" values="0,0;0,0;-8.5,-3.1;-8.5,-3.1"/>
     </circle>
-    <circle cx="433.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="419.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9378;0.9498;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9351;0.9471;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9378;1.0000;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
+        keyTimes="0;0.9351;1.0000;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
     </circle>
+    <rect x="428.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.9378;0.9438;1" values="1;1;0;0" />
+    </rect>
     <rect x="442.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.9405;0.9465;1" values="1;1;0;0" />
@@ -1847,66 +1847,86 @@
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.9432;0.9492;1" values="1;1;0;0" />
     </rect>
-    <rect x="470.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9459;0.9519;1" values="1;1;0;0" />
-    </rect>
-    <rect x="484.0" y="132.0" width="11" height="11" rx="2.5" fill="#60a5fa">
+    <rect x="470.0" y="132.0" width="11" height="11" rx="2.5" fill="#60a5fa">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9486;0.9606;1" values="#60a5fa;#60a5fa;#f8fafc;#60a5fa" />
+        keyTimes="0;0.9459;0.9579;1" values="#60a5fa;#60a5fa;#f8fafc;#60a5fa" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9486;0.9606;0.9986;1" values="1;1;1;0;0" />
+        keyTimes="0;0.9459;0.9579;0.9959;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="489.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="475.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9486;0.9606;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9459;0.9579;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9486;1.0000;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+        keyTimes="0;0.9459;1.0000;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
     </circle>
-    <circle cx="489.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="475.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9486;0.9606;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9459;0.9579;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9486;1.0000;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+        keyTimes="0;0.9459;1.0000;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
     </circle>
-    <circle cx="489.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="475.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9486;0.9606;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9459;0.9579;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9486;1.0000;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+        keyTimes="0;0.9459;1.0000;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
     </circle>
-    <rect x="498.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
+    <rect x="484.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9514;0.9574;1" values="1;1;0;0" />
+        keyTimes="0;0.9486;0.9546;1" values="1;1;0;0" />
     </rect>
-    <rect x="512.0" y="132.0" width="11" height="11" rx="2.5" fill="#38bdf8">
+    <rect x="498.0" y="132.0" width="11" height="11" rx="2.5" fill="#38bdf8">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9541;0.9661;1" values="#38bdf8;#38bdf8;#f8fafc;#38bdf8" />
+        keyTimes="0;0.9514;0.9634;1" values="#38bdf8;#38bdf8;#f8fafc;#38bdf8" />
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9541;0.9661;1.0000;1" values="1;1;1;0;0" />
+        keyTimes="0;0.9514;0.9634;1.0000;1" values="1;1;1;0;0" />
     </rect>
-    <circle cx="517.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9541;0.9661;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9514;0.9634;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9541;1.0000;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
+        keyTimes="0;0.9514;1.0000;1" values="0,0;0,0;4.5,7.8;4.5,7.8"/>
     </circle>
-    <circle cx="517.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9541;0.9661;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9514;0.9634;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9541;1.0000;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
+        keyTimes="0;0.9514;1.0000;1" values="0,0;0,0;-8.5,-3.1;-8.5,-3.1"/>
     </circle>
-    <circle cx="517.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+    <circle cx="503.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9541;0.9661;1.0000;1" values="0;0;1;0;0" />
+        keyTimes="0;0.9514;0.9634;1.0000;1" values="0;0;1;0;0" />
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9541;1.0000;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
+        keyTimes="0;0.9514;1.0000;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
     </circle>
-    <rect x="526.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
+    <rect x="512.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9568;0.9628;1" values="1;1;0;0" />
+        keyTimes="0;0.9541;0.9601;1" values="1;1;0;0" />
     </rect>
+    <rect x="526.0" y="132.0" width="11" height="11" rx="2.5" fill="#3b82f6">
+      <animate attributeName="fill" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.9568;0.9688;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.9568;0.9688;1.0000;1" values="1;1;1;0;0" />
+    </rect>
+    <circle cx="531.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.9568;0.9688;1.0000;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.9568;1.0000;1" values="0,0;0,0;8.5,3.1;8.5,3.1"/>
+    </circle>
+    <circle cx="531.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.9568;0.9688;1.0000;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.9568;1.0000;1" values="0,0;0,0;-8.5,3.1;-8.5,3.1"/>
+    </circle>
+    <circle cx="531.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
+      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.9568;0.9688;1.0000;1" values="0;0;1;0;0" />
+      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+        keyTimes="0;0.9568;1.0000;1" values="0,0;0,0;-1.6,-8.9;-1.6,-8.9"/>
+    </circle>
     <rect x="540.0" y="132.0" width="11" height="11" rx="2.5" fill="#3b82f6">
       <animate attributeName="fill" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.9595;0.9715;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
@@ -1931,30 +1951,10 @@
       <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.9595;1.0000;1" values="0,0;0,0;6.9,-5.8;6.9,-5.8"/>
     </circle>
-    <rect x="554.0" y="132.0" width="11" height="11" rx="2.5" fill="#3b82f6">
-      <animate attributeName="fill" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9622;0.9742;1" values="#3b82f6;#3b82f6;#f8fafc;#3b82f6" />
+    <rect x="554.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9622;0.9742;1.0000;1" values="1;1;1;0;0" />
+        keyTimes="0;0.9622;0.9682;1" values="1;1;0;0" />
     </rect>
-    <circle cx="559.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9622;0.9742;1.0000;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9622;1.0000;1" values="0,0;0,0;9.0,0.0;9.0,0.0"/>
-    </circle>
-    <circle cx="559.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9622;0.9742;1.0000;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9622;1.0000;1" values="0,0;0,0;-5.8,6.9;-5.8,6.9"/>
-    </circle>
-    <circle cx="559.5" cy="137.5" r="1.4" fill="#fde68a" opacity="0">
-      <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9622;0.9742;1.0000;1" values="0;0;1;0;0" />
-      <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
-        keyTimes="0;0.9622;1.0000;1" values="0,0;0,0;-4.5,-7.8;-4.5,-7.8"/>
-    </circle>
     <rect x="568.0" y="132.0" width="11" height="11" rx="2.5" fill="#2d3748">
       <animate attributeName="opacity" dur="26s" repeatCount="indefinite"
         keyTimes="0;0.9649;0.9709;1" values="1;1;0;0" />
