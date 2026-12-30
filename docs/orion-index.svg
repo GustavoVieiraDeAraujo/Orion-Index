@@ -25,23 +25,23 @@
     <text x="20" y="65" class="lbl">Python</text>
     <rect x="20" y="73" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="73" width="286" height="11" rx="5.5" fill="#3572A5" class="bar"/>
-    <text x="314" y="82" class="val">1754.6k</text>
+    <text x="314" y="82" class="val">1744.1k</text>
     <text x="20" y="115" class="lbl">JavaScript</text>
     <rect x="20" y="123" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="123" width="195" height="11" rx="5.5" fill="#f1e05a" class="bar"/>
-    <text x="314" y="132" class="val">1193.9k</text>
+    <text x="314" y="132" class="val">1191.7k</text>
     <text x="20" y="165" class="lbl">TypeScript</text>
     <rect x="20" y="173" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="173" width="144" height="11" rx="5.5" fill="#3178c6" class="bar"/>
-    <text x="314" y="182" class="val">883.8k</text>
+    <text x="314" y="182" class="val">875.1k</text>
     <text x="20" y="215" class="lbl">Java</text>
     <rect x="20" y="223" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="223" width="43" height="11" rx="5.5" fill="#b07219" class="bar"/>
-    <text x="314" y="232" class="val">261.3k</text>
+    <text x="314" y="232" class="val">259.4k</text>
     <text x="20" y="265" class="lbl">C++</text>
     <rect x="20" y="273" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="273" width="24" height="11" rx="5.5" fill="#f34b7d" class="bar"/>
-    <text x="314" y="282" class="val">149.5k</text>
+    <text x="314" y="282" class="val">148.8k</text>
 </g>
 <g transform="translate(396.0,0.0)">
   <defs>
@@ -69,19 +69,19 @@
     <text x="20" y="65" class="lbl">JavaScript</text>
     <rect x="20" y="73" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="73" width="286" height="11" rx="5.5" fill="#f1e05a" class="bar"/>
-    <text x="314" y="82" class="val">50.43M</text>
+    <text x="314" y="82" class="val">50.47M</text>
     <text x="20" y="115" class="lbl">Python</text>
     <rect x="20" y="123" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="123" width="218" height="11" rx="5.5" fill="#3572A5" class="bar"/>
-    <text x="314" y="132" class="val">38.48M</text>
+    <text x="314" y="132" class="val">38.52M</text>
     <text x="20" y="165" class="lbl">Java</text>
     <rect x="20" y="173" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="173" width="127" height="11" rx="5.5" fill="#b07219" class="bar"/>
-    <text x="314" y="182" class="val">22.37M</text>
+    <text x="314" y="182" class="val">22.38M</text>
     <text x="20" y="215" class="lbl">TypeScript</text>
     <rect x="20" y="223" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="223" width="119" height="11" rx="5.5" fill="#3178c6" class="bar"/>
-    <text x="314" y="232" class="val">21.02M</text>
+    <text x="314" y="232" class="val">21.04M</text>
     <text x="20" y="265" class="lbl">C#</text>
     <rect x="20" y="273" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="273" width="46" height="11" rx="5.5" fill="#178600" class="bar"/>
@@ -113,23 +113,23 @@
     <text x="20" y="65" class="lbl">IA / Machine Learning</text>
     <rect x="20" y="73" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="73" width="286" height="11" rx="5.5" fill="#a78bfa" class="bar"/>
-    <text x="314" y="82" class="val">297.1k</text>
+    <text x="314" y="82" class="val">298.0k</text>
     <text x="20" y="115" class="lbl">APIs</text>
     <rect x="20" y="123" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="123" width="151" height="11" rx="5.5" fill="#a78bfa" class="bar"/>
-    <text x="314" y="132" class="val">157.3k</text>
+    <text x="314" y="132" class="val">157.7k</text>
     <text x="20" y="165" class="lbl">Automação</text>
     <rect x="20" y="173" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="173" width="128" height="11" rx="5.5" fill="#a78bfa" class="bar"/>
-    <text x="314" y="182" class="val">133.1k</text>
+    <text x="314" y="182" class="val">133.6k</text>
     <text x="20" y="215" class="lbl">Ciência de Dados</text>
     <rect x="20" y="223" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="223" width="91" height="11" rx="5.5" fill="#a78bfa" class="bar"/>
-    <text x="314" y="232" class="val">94.1k</text>
+    <text x="314" y="232" class="val">94.4k</text>
     <text x="20" y="265" class="lbl">Segurança</text>
     <rect x="20" y="273" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="273" width="59" height="11" rx="5.5" fill="#a78bfa" class="bar"/>
-    <text x="314" y="282" class="val">61.4k</text>
+    <text x="314" y="282" class="val">61.7k</text>
 </g>
 <g transform="translate(396.0,336.0)">
   <defs>
@@ -164,11 +164,11 @@
     <text x="314" y="132" class="val">5.0%</text>
     <text x="20" y="165" class="lbl">Python</text>
     <rect x="20" y="173" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="173" width="154" height="11" rx="5.5" fill="#3572A5" class="bar"/>
-    <text x="314" y="182" class="val">4.6%</text>
+    <rect x="20" y="173" width="152" height="11" rx="5.5" fill="#3572A5" class="bar"/>
+    <text x="314" y="182" class="val">4.5%</text>
     <text x="20" y="215" class="lbl">TypeScript</text>
     <rect x="20" y="223" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="223" width="142" height="11" rx="5.5" fill="#3178c6" class="bar"/>
+    <rect x="20" y="223" width="140" height="11" rx="5.5" fill="#3178c6" class="bar"/>
     <text x="314" y="232" class="val">4.2%</text>
     <text x="20" y="265" class="lbl">Swift</text>
     <rect x="20" y="273" width="286" height="11" rx="5.5" class="track"/>
