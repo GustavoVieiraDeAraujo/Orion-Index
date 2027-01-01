@@ -37,8 +37,8 @@
     <rect x="20" y="223" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="223" width="171" height="11" rx="5.5" fill="#38bdf8" class="bar"/>
     <text x="314" y="232" class="val">6.423</text>
-    <text x="20" y="265" class="lbl">Processo-Seletivo-Crescer-CWI</text>
+    <text x="20" y="265" class="lbl">Kalymos-Fornax</text>
     <rect x="20" y="273" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="273" width="135" height="11" rx="5.5" fill="#38bdf8" class="bar"/>
-    <text x="314" y="282" class="val">5.074</text>
+    <text x="314" y="282" class="val">5.076</text>
 </svg>

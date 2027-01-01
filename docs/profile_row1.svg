@@ -38,10 +38,10 @@
     <rect x="20" y="223" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="223" width="171" height="11" rx="5.5" fill="#38bdf8" class="bar"/>
     <text x="314" y="232" class="val">6.423</text>
-    <text x="20" y="265" class="lbl">Processo-Seletivo-Crescer-CWI</text>
+    <text x="20" y="265" class="lbl">Kalymos-Fornax</text>
     <rect x="20" y="273" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="273" width="135" height="11" rx="5.5" fill="#38bdf8" class="bar"/>
-    <text x="314" y="282" class="val">5.074</text>
+    <text x="314" y="282" class="val">5.076</text>
 </g>
 <g transform="translate(396.0,0.0)">
   <defs>
@@ -69,23 +69,23 @@
     <text x="20" y="65" class="lbl">Python</text>
     <rect x="20" y="73" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="73" width="286" height="11" rx="5.5" fill="#3572A5" class="bar"/>
-    <text x="314" y="82" class="val">27.6%</text>
+    <text x="314" y="82" class="val">27.8%</text>
     <text x="20" y="115" class="lbl">C++</text>
     <rect x="20" y="123" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="123" width="169" height="11" rx="5.5" fill="#f34b7d" class="bar"/>
-    <text x="314" y="132" class="val">16.4%</text>
+    <rect x="20" y="123" width="168" height="11" rx="5.5" fill="#f34b7d" class="bar"/>
+    <text x="314" y="132" class="val">16.3%</text>
     <text x="20" y="165" class="lbl">C</text>
     <rect x="20" y="173" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="173" width="164" height="11" rx="5.5" fill="#555555" class="bar"/>
+    <rect x="20" y="173" width="162" height="11" rx="5.5" fill="#555555" class="bar"/>
     <text x="314" y="182" class="val">15.8%</text>
     <text x="20" y="215" class="lbl">JavaScript</text>
     <rect x="20" y="223" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="223" width="139" height="11" rx="5.5" fill="#f1e05a" class="bar"/>
+    <rect x="20" y="223" width="138" height="11" rx="5.5" fill="#f1e05a" class="bar"/>
     <text x="314" y="232" class="val">13.4%</text>
     <text x="20" y="265" class="lbl">Ruby</text>
     <rect x="20" y="273" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="273" width="124" height="11" rx="5.5" fill="#701516" class="bar"/>
-    <text x="314" y="282" class="val">12.0%</text>
+    <rect x="20" y="273" width="123" height="11" rx="5.5" fill="#701516" class="bar"/>
+    <text x="314" y="282" class="val">11.9%</text>
 </g>
 <g transform="translate(0.0,336.0)">
   <defs>
@@ -157,18 +157,18 @@
     <text x="20" y="65" class="lbl">Orion-Index</text>
     <rect x="20" y="73" width="286" height="11" rx="5.5" class="track"/>
     <rect x="20" y="73" width="286" height="11" rx="5.5" fill="#f59e0b" class="bar"/>
-    <text x="314" y="82" class="val">465</text>
+    <text x="314" y="82" class="val">467</text>
     <text x="20" y="115" class="lbl">Processo-Seletivo-Crescer-CWI</text>
     <rect x="20" y="123" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="123" width="141" height="11" rx="5.5" fill="#f59e0b" class="bar"/>
+    <rect x="20" y="123" width="140" height="11" rx="5.5" fill="#f59e0b" class="bar"/>
     <text x="314" y="132" class="val">229</text>
     <text x="20" y="165" class="lbl">Kalymos-Fornax</text>
     <rect x="20" y="173" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="173" width="89" height="11" rx="5.5" fill="#f59e0b" class="bar"/>
-    <text x="314" y="182" class="val">144</text>
+    <rect x="20" y="173" width="93" height="11" rx="5.5" fill="#f59e0b" class="bar"/>
+    <text x="314" y="182" class="val">152</text>
     <text x="20" y="215" class="lbl">Ciplus-Front-End</text>
     <rect x="20" y="223" width="286" height="11" rx="5.5" class="track"/>
-    <rect x="20" y="223" width="60" height="11" rx="5.5" fill="#f59e0b" class="bar"/>
+    <rect x="20" y="223" width="59" height="11" rx="5.5" fill="#f59e0b" class="bar"/>
     <text x="314" y="232" class="val">97</text>
     <text x="20" y="265" class="lbl">Trabalho-2-Metodos-de-Programacao-Back-…</text>
     <rect x="20" y="273" width="286" height="11" rx="5.5" class="track"/>
